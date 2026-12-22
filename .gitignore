@@ -1,0 +1,17 @@
+# Скомпилированные файлы
+*.class
+out/
+
+# Настройки IntelliJ IDEA
+.idea/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# В репозитории только исходники, README и .gitignore
+/*
+!/.gitignore
+!/README.md
+!/src/
