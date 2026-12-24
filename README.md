@@ -47,3 +47,12 @@ Java 27, IntelliJ IDEA.
 | 21. Шаблонный метод минимума в массиве | Module 02 part 3, №5 | src/lesson03/task21 | готово |
 | 22. Шаблонный метод сортировки массива | Module 02 part 3, №6 | src/lesson03/task22 | готово |
 | 23. Шаблонный метод двоичного поиска | Module 02 part 3, №7 | src/lesson03/task23 | готово |
+
+## Проект «Передача фотографий» (`src/project_photo`)
+
+Клиентско-серверное приложение: клиент выбирает картинку и отправляет её на сервер, сервер сохраняет файл в папку `images`, показывает миниатюры в списке и открывает выбранную картинку в отдельном окне.
+
+- **back** (`project_photo.back.PhotoServer`) — сеть, сохранение, список файлов и масштабирование
+- **front** (`project_photo.front`) — `ServerWindow`, `ClientWindow`
+
+Запуск: сначала `project_photo.front.ServerWindow`, затем `project_photo.front.ClientWindow` (порт 5555, папка `images`).
